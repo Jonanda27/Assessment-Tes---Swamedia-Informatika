@@ -1,0 +1,20 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+}
+
+.dashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 60px; /* Space for mini sidebar */
+  transition: margin-left 0.3s ease;
+  min-width: 0; /* Mencegah overflow grid */
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: 1.5rem;
+  width: 100%;
+}
